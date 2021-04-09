@@ -5,7 +5,7 @@
 3. In the login dialog that appears, enter the one-time passcode from the mobile app, and log in
 4. Confirm that your currently-valid code signing certificate is listed; remove any expired certificates from the list.  You may close the window, but keep SimplySign Desktop running
 5. Launch a command line window.  Change directory to the location of "signtool.exe"
-6. Execute the following command to sign the NSIS installer:
+6. Execute the following command to sign the installer:
 ```
 signtool sign /n "<Name of certificate owner>" / t http://time.certum.pl/ /fd sha1 /v <EXE file to sign>
 ```
