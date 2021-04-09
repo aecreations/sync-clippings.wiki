@@ -7,7 +7,7 @@
 5. Launch a command line window.  Change directory to the location of "signtool.exe"
 6. Execute the following command to sign the installer:
 ```
-signtool sign /n "<Name of certificate owner>" / t http://time.certum.pl/ /fd sha1 /v <EXE file to sign>
+signtool sign /n "<Name of certificate owner>" /t http://time.certum.pl/ /fd sha1 /v <EXE file to sign>
 ```
 7. Verify the signed file:
 ```
