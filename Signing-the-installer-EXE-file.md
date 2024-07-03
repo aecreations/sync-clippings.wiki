@@ -19,3 +19,6 @@ signtool verify /pa <Signed EXE file to verify>
 Full instructions:
 
 https://www.files.certum.eu/documents/manual_en/Signing_with_the_use_of_jarsigner_tool_and_signtool.pdf
+
+Latest version of SmartSign software:
+https://support.certum.eu/en/cert-offer-smart-sign/
