@@ -6,18 +6,15 @@
 ## Instructions
 
 Navigate to the folder where the signed installer package is located, then execute:
-```
-xcrun notarytool submit <package filename> --apple-id <your Apple ID> --team-id <your Apple Developer team ID> --password <app-specific password> --wait
-```
+
+`xcrun notarytool submit <package filename> --apple-id <your Apple ID> --team-id <your Apple Developer team ID> --password <app-specific password> --wait`
 
 The `--wait` argument will cause the tool to wait until results of the notarization process are returned from Apple.
 
 It is recommended to check the results of notarization to confirm that it was successful, even if the status returned by the preceding command is "Accepted."  To do this, note the submission ID (a GUID) in the output from the above command, then run:
-```
-xcrun notarytool log <submission ID> --apple-id <your Apple ID> --team-id <your Apple Developer team ID> --password <app-specific password>
-```
+
+`xcrun notarytool log <submission ID> --apple-id <your Apple ID> --team-id <your Apple Developer team ID> --password <app-specific password>`
 
 Finally, run the following command to embed the notarization info into the installer package:
-```
-xcrun stapler staple <package filename>
-```
+
+`xcrun stapler staple <package filename>`
