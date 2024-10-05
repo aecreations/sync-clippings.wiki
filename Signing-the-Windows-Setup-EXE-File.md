@@ -8,13 +8,13 @@
 6. Paste the thumbprint into a text editor, then remove all the spaces in it and then copy again.
 7. Launch a command line window.  Change directory to the location of "signtool.exe"
 8. Execute the following command to sign the installer:
-```
-signtool sign /sha1 "<thumbprint>" /tr http://time.certum.pl/ /td sha256 /fd sha256 /v <EXE file to sign>
-```
+
+`signtool sign /sha1 "<thumbprint>" /tr http://time.certum.pl/ /td sha256 /fd sha256 /v <EXE file to sign>`
+
 9. Verify the signed file:
-```
-signtool verify /pa <Signed EXE file to verify>
-```
+
+`signtool verify /pa <Signed EXE file to verify>`
+
 
 Full instructions:
 
