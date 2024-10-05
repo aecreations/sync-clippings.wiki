@@ -11,7 +11,7 @@ Navigate to the folder where the signed installer package is located, then execu
 
 The `--wait` argument will cause the tool to wait until results of the notarization process are returned from Apple.
 
-It is recommended to check the results of notarization to confirm that it was successful, even if the status returned by the preceding command is "Accepted."  To do this, note the submission ID (a GUID) in the output from the above command, then run:
+It's recommended to check the results of notarization to confirm that it was successful, even if the status returned by the preceding command is "Accepted."  To do this, note the submission ID (a GUID) in the output from the above command, then run:
 
 `xcrun notarytool log <submission ID> --apple-id <your Apple ID> --team-id <your Apple Developer team ID> --password <app-specific password>`
 
