@@ -1,7 +1,7 @@
 **Instructions:**
 
 1. On your mobile device, launch the SimplySign mobile app.  Tap "Generate Token"
-2. In a Windows 7 VM, launch the SimplySign desktop app.  Right-click on the system tray icon and select Connect to SimplySign
+2. On Windows, launch the SimplySign desktop app.  Right-click on the system tray icon and select Connect to SimplySign
 3. In the login dialog that appears, enter the one-time passcode from the mobile app, and log in
 4. Confirm that your currently-valid code signing certificate is listed; remove any expired certificates from the list.
 5. Right-click on the code signing certificate to view its details.  Copy the value of the "Thumbprint" field (a SHA-1 hash).
