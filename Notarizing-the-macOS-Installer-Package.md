@@ -1,5 +1,5 @@
 ## Requirements
-1. Sign the executable and supporting program files, then build and sign the installer package, by running the shell scripts `prep-pyinstaller-app.sh` and either `build-macos-x64.sh` (for Intel Macs) or `build-macos-arm64.sh` (for Apple Silicon Macs)
+1. Sign the executable and supporting program files, then build and sign the installer package
 2. Sign in to your Apple Account and create an app-specific password.  Make note of it for the steps below
 3. Also make note of your Apple Developer team ID.  This can be obtained from the Apple Developer website by logging in and then navigating to "Membership Details"
 
