@@ -15,7 +15,7 @@ It's recommended to check the results of notarization to confirm that it was suc
 
 `xcrun notarytool log <submission ID> --apple-id <your Apple ID> --team-id <your Apple Developer team ID> --password <app-specific password>`
 
-Finally, run the following command to embed the notarization info into the installer package:
+Finally, run the following command to embed the notarization data into the installer package:
 
 `xcrun stapler staple <package filename>`
 
