@@ -5,7 +5,7 @@
 
 ## Instructions
 
-Navigate to the folder where the signed installer package is located, then execute:
+Open Terminal, then navigate to the folder where the signed installer package is located, then execute:
 
 `xcrun notarytool submit <package filename> --apple-id <your Apple ID> --team-id <your Apple Developer team ID> --password <app-specific password> --wait`
 
