@@ -19,6 +19,6 @@ Finally, run the following command to embed the notarization info into the insta
 
 `xcrun stapler staple <package filename>`
 
-### Running notarytool on macOS Catalina
+### Running notarytool on macOS 10.15 Catalina
 
 Run `notarytool` directly, omitting `xcrun`.
